@@ -1,6 +1,0 @@
-@DynamicSurveyApp_HostAddress = http://localhost:5124
-
-GET {{DynamicSurveyApp_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
