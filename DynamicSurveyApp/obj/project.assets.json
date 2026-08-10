@@ -487,11 +487,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\projects\\Personal\\mini-dynamic-survey-app\\backend\\DynamicSurveyApp\\DynamicSurveyApp.csproj",
+      "projectUniqueName": "D:\\projects\\Personal\\mini-dynamic-survey-app\\DynamicSurveyApp\\DynamicSurveyApp.csproj",
       "projectName": "DynamicSurveyApp",
-      "projectPath": "D:\\projects\\Personal\\mini-dynamic-survey-app\\backend\\DynamicSurveyApp\\DynamicSurveyApp.csproj",
+      "projectPath": "D:\\projects\\Personal\\mini-dynamic-survey-app\\DynamicSurveyApp\\DynamicSurveyApp.csproj",
       "packagesPath": "C:\\Users\\STL\\.nuget\\packages\\",
-      "outputPath": "D:\\projects\\Personal\\mini-dynamic-survey-app\\backend\\DynamicSurveyApp\\obj\\",
+      "outputPath": "D:\\projects\\Personal\\mini-dynamic-survey-app\\DynamicSurveyApp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\STL\\AppData\\Roaming\\NuGet\\NuGet.Config"
